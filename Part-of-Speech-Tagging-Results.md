@@ -1,1 +1,2 @@
-![](https://github.com/meera1hahn/cs571/blob/eef72b63ede8a4c2388a851f3ff4efb4600c2fa5/src/test/resources/img/meera_hahn.png)
+![](https://github.com/meera1hahn/cs571/blob/master/src/test/resources/img/quiz1data.png)
+![](https://github.com/meera1hahn/cs571/blob/master/src/test/resources/img/quiz1data1.png)
