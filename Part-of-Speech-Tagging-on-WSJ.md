@@ -1,6 +1,7 @@
 I experimented with using different learning algorithms. 
 I tried adagrad mini batch, adadelta mini batch and average perceptron.
-I set the feature cutoff to 5 and set the label cutoff to 5 as well.
+I set the feature cutoff to 9 and set the label cutoff to 6.
+From the results below you can see that the adadelta mini batch preformed the best. 
 
 
 **Results:**
