@@ -33,6 +33,7 @@ AdaDelta: batch ratio = 0.1, average = false, learning rate = 0.01, decaying rat
 - # of instances: 912344
 - # of labels   : 45
 - # of features : 120176
+
 final score: 97.15
 
 _AVERAGE PERCEPTRON_
