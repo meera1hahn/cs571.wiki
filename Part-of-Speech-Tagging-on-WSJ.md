@@ -7,6 +7,7 @@ I set the feature cutoff to 5 and set the label cutoff to 5 as well.
 
 
 _ADAGRAD_
+
 Collecting lexicons:
 - # of ambiguity classes: 38207
 
@@ -21,6 +22,7 @@ final score: 96.99
 
 
 _ADADELTA_
+
 Collecting lexicons:
 - # of ambiguity classes: 38207
 
