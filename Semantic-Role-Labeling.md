@@ -1,4 +1,4 @@
-        //returns argument candidates using the higher-order pruning.
+      //returns argument candidates using the higher-order pruning.
 	public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, int predicateID)
 	{
 		List<NLPNode> argumentCandidates = new ArrayList<NLPNode>();
