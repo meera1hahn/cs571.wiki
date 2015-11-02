@@ -16,7 +16,7 @@
 			previous = current;
 			current = current.getDependencyHead();
 			for (NLPNode node : current.getDependentList()) {
-				if (node.equals(predicate) && !argumentCandidates.contains(node)) {
+				if (!node.equals(predicate) && !argumentCandidates.contains(node)) {
 						argumentCandidates.add(node);
 				}
 			}
