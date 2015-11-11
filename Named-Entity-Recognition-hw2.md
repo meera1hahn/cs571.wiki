@@ -4,7 +4,6 @@
 * Clone our [Emory NLP repository](https://github.com/meera1hahn/emorynlp)
 * Use the config file provided in that repository called config_ner_train.xml 
 * Download the benchmark [dataset](http://mathcs.emory.edu/~choi/courses/cs571/dat/ner.tgz) and [brown clusters](http://mathcs.emory.edu/~choi/courses/cs571/dat/brown-rcv1.clean.tokenized-CoNLL03.txt-c1000-freq1.txt.xz).
-* Run with feature template 1 (when running include the argument '-f 1')
 
 Clone our repo and set up maven with:  
 ```
