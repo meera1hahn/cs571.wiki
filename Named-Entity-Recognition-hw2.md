@@ -14,8 +14,6 @@ Then change the cong fig file so that it /PATH/TO/BrownClusters/ is set correctl
 
 Then run NERTrain.java with
 ```
-mvn exec:java -Dexec.mainClass="edu.emory.mathcs.nlp.bin.DEPTrain" -Dexec.args="-c /PATH/TO/DIRECTORY/src/main/resources/configuration/config_train_dep.xml -t /PATH/TO/TRAIN/DATA -d /PATH/TO/DEV/DATA -te dep -de dep -f 1"
-
 mvn exec:java -Dexec.mainClass="edu.emory.mathcs.nlp.bin.NERTrain" -Dexec.args="-c /PATH/TO/DIRECTORY/src/main/resources/configuration/config_train_ner.xml -t /PATH/TO/DIRECTORY/eng.trn.bilou -d /PATH/TO/DIRECTORY/eng.tst.bilou -te bilou -de bilou"
 ```  
 
