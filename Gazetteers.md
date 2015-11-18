@@ -1,236 +1,236 @@
-**Gender Neutral**
-pope
-player
-royalty
-rider
-figure
-astronaut
-member
-character
-model
-athlete
-judge
-coach
-boxer
-boxer
-mayor
-designer
-manager
-swimmer
-journalist
-skater
-trainer
-coach
-priest
-baronet
-officer
-artist
-architect
-curler
-driver
-congressman
-entomologist
-cleric
-saint
-historian
-cricketer
-actor
-canoeist
-wrestler
-rower
-agent
-instrumentalist
-skater
-criminal
-guitarist
-presenter
-athlete
-prime-minister
-murderer
-sumowrestler
-cardinal
-painter
-senator
-chancellor
-person
-king
-queen
-noble
-horserider
-driver
-governor
-bishop
-gymnast
-scientist
-jockey
-monarch
-comedian
-photographer
-poet
-medician
-cyclist
-philosopher
-economist
-politician
-chef
-engineer
-ambassador
-skier
-writer
+* **Gender Neutral**
+* pope
+* player
+* royalty
+* rider
+* figure
+* astronaut
+* member
+* character
+* model
+* athlete
+* judge
+* coach
+* boxer
+* boxer
+* mayor
+* designer
+* manager
+* swimmer
+* journalist
+* skater
+* trainer
+* coach
+* priest
+* baronet
+* officer
+* artist
+* architect
+* curler
+* driver
+* congressman
+* entomologist
+* cleric
+* saint
+* historian
+* cricketer
+* actor
+* canoeist
+* wrestler
+* rower
+* agent
+* instrumentalist
+* skater
+* criminal
+* guitarist
+* presenter
+* athlete
+* prime-minister
+* murderer
+* sumowrestler
+* cardinal
+* painter
+* senator
+* chancellor
+* person
+* king
+* queen
+* noble
+* horserider
+* driver
+* governor
+* bishop
+* gymnast
+* scientist
+* jockey
+* monarch
+* comedian
+* photographer
+* poet
+* medician
+* cyclist
+* philosopher
+* economist
+* politician
+* chef
+* engineer
+* ambassador
+* skier
+* writer
 
-**Female**
-manageress
-heiress
-Mrs.
-widow
-prophetess
-nun
-daughter-in-law
-mummy
-washerwoman
-mother
-landlady
-sultana
-mother-in-law
-mayoress
-princess
-shepherdess
-step-daughter
-mama
-female
-prosecutrix
-Scout
-sister
-actress
-hostess
-proprietress
-Negress
-millionairess
-goddess
-wife
-lass
-headmistress
-masseuse
-girl
-tailoress
-empress
-administratrix
-czarina
-stewardess
-duchess
-step-mother
-daughter
-poetess
-bride
-spinster
-woman
-squaw
-mum
-countess
-queen
-postwoman
-madam
-usherette
-niece
-prietess
-aunt
-fiancee
-murderess
-waitress
-grandmother
-huntress
-policewoman
-authoress
-granddaughter
-conductress
-giantess
-monitress
-mistress
-postmistress
-protectress
-lady
-testatrix
-witch
-heroine
-milkmaid
-matron
-maidservant
+* **Female**
+* manageress
+* heiress
+* Mrs.
+* widow
+* prophetess
+* nun
+* daughter-in-law
+* mummy
+* washerwoman
+* mother
+* landlady
+* sultana
+* mother-in-law
+* mayoress
+* princess
+* shepherdess
+* step-daughter
+* mama
+* female
+* prosecutrix
+* Scout
+* sister
+* actress
+* hostess
+* proprietress
+* Negress
+* millionairess
+* goddess
+* wife
+* lass
+* headmistress
+* masseuse
+* girl
+* tailoress
+* empress
+* administratrix
+* czarina
+* stewardess
+* duchess
+* step-mother
+* daughter
+* poetess
+* bride
+* spinster
+* woman
+* squaw
+* mum
+* countess
+* queen
+* postwoman
+* madam
+* usherette
+* niece
+* prietess
+* aunt
+* fiancee
+* murderess
+* waitress
+* grandmother
+* huntress
+* policewoman
+* authoress
+* granddaughter
+* conductress
+* giantess
+* monitress
+* mistress
+* postmistress
+* protectress
+* lady
+* testatrix
+* witch
+* heroine
+* milkmaid
+* matron
+* maidservant
 
-**MALE**
-widower
-father-in-law
-step-son
-duke
-washerman
-steward
-dad
-milkman
-Mr.
-husband
-lad
-fiance
-usher
-son
-postman
-papa
-host
-giant
-nephew
-brave
-grandfather
-hunter
-son-in-law
-king
-mayor
-author
-murderer
-count
-Boy
-bridegroom
-millionaire
-emperor
-governor
-brother
-male
-testator
-landlord
-czar
-father
-lord
-prophet
-uncle
-protector
-tailor
-hero
-shepherd
-boy
-manservant
-administrator
-heir
-postmaster
-Negro
-masseur
-poet
-man
-proprietor
-sir
-prince
-grandson
-manager
-bachelor
-headmaster
-step-father
-priest
-monitor
-prosecutor
-monk
-conductor
-master
-actor
-daddy
-sultan
-wizard
-waiter
-gentleman
-god
-policeman
+* **MALE**
+* widower
+* father-in-law
+* step-son
+* duke
+* washerman
+* steward
+* dad
+* milkman
+* Mr.
+* husband
+* lad
+* fiance
+* usher
+* son
+* postman
+* papa
+* host
+* giant
+* nephew
+* brave
+* grandfather
+* hunter
+* son-in-law
+* king
+* mayor
+* author
+* murderer
+* count
+* Boy
+* bridegroom
+* millionaire
+* emperor
+* governor
+* brother
+* male
+* testator
+* landlord
+* czar
+* father
+* lord
+* prophet
+* uncle
+* protector
+* tailor
+* hero
+* shepherd
+* boy
+* manservant
+* administrator
+* heir
+* postmaster
+* Negro
+* masseur
+* poet
+* man
+* proprietor
+* sir
+* prince
+* grandson
+* manager
+* bachelor
+* headmaster
+* step-father
+* priest
+* monitor
+* prosecutor
+* monk
+* conductor
+* master
+* actor
+* daddy
+* sultan
+* wizard
+* waiter
+* gentleman
+* god
+* policeman
