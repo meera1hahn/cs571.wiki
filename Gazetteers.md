@@ -1,3 +1,4 @@
+I got the Gender Neutral Terms from Dbpedia by taking all the other classes in the ontology related to person that were one word. I got the male and female nouns from a online list. 
 * **Gender Neutral**
 * pope
 * player
